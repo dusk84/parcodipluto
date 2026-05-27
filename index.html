@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Parco di Pluto - Asilo per Cani & Associazione Cinofila Roma</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.5)), url('https://images.unsplash.com/photo-1544568100-847a948585b9?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-bold text-xl tracking-tight text-emerald-700">
+                <i class="fa-solid fa-bone text-2xl text-amber-500"></i>
+                <div>
+                    <span class="block">IL PARCO DI PLUTO</span>
+                    <span class="text-xs text-slate-400 font-normal block tracking-normal -mt-1">Associazione Cinofila • Roma</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-slate-600">
+                <a href="#chi-siamo" class="hover:text-emerald-700 transition-colors">Chi Siamo</a>
+                <a href="#servizi" class="hover:text-emerald-700 transition-colors">L'Asilo & Servizi</a>
+                <a href="#struttura" class="hover:text-emerald-700 transition-colors">Il Parco</a>
+                <a href="#contatti" class="hover:text-emerald-700 transition-colors">Contatti</a>
+            </nav>
+
+            <div>
+                <a href="https://wa.me/393888959111" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-5 py-2.5 rounded-full shadow-md transition-all text-sm flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Scrivici ora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-bg h-[calc(100vh-5rem)] min-h-[550px] flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl text-white">
+            <span class="inline-block bg-amber-500 text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4 shadow-sm">Il posto sicuro per cani felici</span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6">
+                Il cane deve fare il cane.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-100 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Meno sensi di colpa quando sei al lavoro. Un'oasi di pace a Mezzocammino dove esplorare in libertà, socializzare in sicurezza e correre senza guinzaglio.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#servizi" class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all">
+                    Scopri i Servizi per i Soci
+                </a>
+                <a href="#contatti" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-xl border border-white/30 backdrop-blur-sm transition-all">
+                    Vieni a Trovarci
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-slate-50 rounded-2xl flex items-start gap-4">
+                    <div class="bg-emerald-100 text-emerald-700 p-3 rounded-xl">
+                        <i class="fa-solid fa-seedling text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Interazione con la Natura</h3>
+                        <p class="text-slate-600 text-sm">Spazi verdi controllati per stimolare l'olfatto e la mente in totale libertà.</p>
+                    </div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl flex items-start gap-4">
+                    <div class="bg-emerald-100 text-emerald-700 p-3 rounded-xl">
+                        <i class="fa-solid fa-users text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Socializzazione Guidata</h3>
+                        <p class="text-slate-600 text-sm">Preveniamo i comportamenti distruttivi favorendo l'interazione con i suoi simili.</p>
+                    </div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl flex items-start gap-4">
+                    <div class="bg-emerald-100 text-emerald-700 p-3 rounded-xl">
+                        <i class="fa-solid fa-user-shield text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Serenità Quotidiana</h3>
+                        <p class="text-slate-600 text-sm">Aggiornamenti costanti sulle attività del tuo cane e una struttura in massima sicurezza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servizi" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">I Servizi per i nostri Soci Cinofili</h2>
+                <p class="mt-4 text-slate-600">Progettati esclusivamente per garantire il benessere psicofisico del tuo amico a quattro zampe.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div class="space-y-6">
+                    <span class="text-emerald-700 font-bold text-sm tracking-wider uppercase">Niente Gabbie, Solo Libertà</span>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">L'Asilo Diurno Diurno</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        L'asilo è aperto dal lunedì al sabato per accogliere il tuo cane quando non puoi dedicargli il tempo che merita. Troverà un ambiente protetto, giochi di attivazione mentale e un team pronto a prendersene cura, con la possibilità di richiedere un supporto educativo per correggere le cattive abitudini.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-slate-600 text-sm">
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Orari flessibili (dalle 8:00)</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Addestratore cinofilo su richiesta</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Veterinario di riferimento</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> Convenzione r.c. Generali</div>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md h-96 bg-slate-200">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Cani giocano insieme" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <i class="fa-solid fa-cake-candles text-amber-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Feste Private</h4>
+                    <p class="text-slate-600 text-sm">Possibilità di affittare l'intero spazio verde riservato per festeggiare il compleanno del tuo amico peloso in totale sicurezza.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <i class="fa-solid fa-dove text-amber-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Falconeria avanzata</h4>
+                    <p class="text-slate-600 text-sm">Corsi esclusivi di avvicinamento ai rapaci e gestione di tecniche di falconeria avanzata all'interno della struttura.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <i class="fa-solid fa-handshake text-amber-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Convenzioni Speciali</h4>
+                    <p class="text-slate-600 text-sm">Agevolazioni per polizze veterinarie e sconti dedicati per l'acquisto di cibo e accessori con i rivenditori di zona.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatti" class="py-20 bg-slate-900 text-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold">Vieni a trovarci a Mezzocammino</h2>
+                <p class="text-slate-400">
+                    Siamo pronti ad accogliere te e il tuo compagno a quattro zampe per farti scoprire la nostra oasi verde di libertà.
+                </p>
+                
+                <div class="space-y-4 font-medium">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-location-dot text-amber-500 text-xl w-6"></i>
+                        <span>Via di Mezzocammino, 42 - 00128 Roma</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-amber-500 text-xl w-6"></i>
+                        <span>Cell / WhatsApp: 388 89 59 111</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-amber-500 text-xl w-6"></i>
+                        <span>ilparcodipluto@gmail.com</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-clock text-amber-500 text-xl w-6 mt-1"></i>
+                        <div>
+                            <span class="block">Lun - Ven: 08:00 - 18:00</span>
+                            <span class="block">Sabato: 08:00 - 14:00</span>
+                            <span class="text-xs text-slate-400 font-normal block mt-1">(Possibilità di apertura anticipata con contributo aggiuntivo)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                <h3 class="font-bold text-xl mb-4 text-white">Richiedi una prova gratuita o informazioni</h3>
+                <form class="space-y-4 text-slate-900">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="Il tuo nome" class="p-3 bg-white rounded-xl w-full text-sm outline-none">
+                        <input type="text" placeholder="Nome del cane" class="p-3 bg-white rounded-xl w-full text-sm outline-none">
+                    </div>
+                    <input type="email" placeholder="La tua email" class="p-3 bg-white rounded-xl w-full text-sm outline-none">
+                    <textarea placeholder="Raccontaci brevemente le esigenze del tuo cane..." rows="3" class="p-3 bg-white rounded-xl w-full text-sm outline-none"></textarea>
+                    <button type="button" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 rounded-xl transition-colors text-sm">
+                        Invia Richiesta
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 py-8 border-t border-slate-900 text-xs text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="mb-2">Associazione Cinofila "Il Parco di Pluto" - Via di Mezzocammino 42, 00128 Roma</p>
+            <p>&copy; 2026 Restyling Mockup Concept. Ispirato alla community di Amici di Onda.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
